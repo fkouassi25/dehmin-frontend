@@ -8,22 +8,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
     <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="{{ asset('css/bootstrap.min.css') }}">
 
     <!-- FontAwesome CSS -->
-    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="{{ asset('css/font-awesome.min.css') }}">
 
     <!-- ElegantFonts CSS -->
-    <link rel="stylesheet" href="css/elegant-fonts.css">
+    <link rel="stylesheet" href="{{ asset('css/elegant-fonts.css') }}">
 
     <!-- themify-icons CSS -->
-    <link rel="stylesheet" href="css/themify-icons.css">
+    <link rel="stylesheet" href="{{ asset('css/themify-icons.css') }}">
 
     <!-- Swiper CSS -->
-    <link rel="stylesheet" href="css/swiper.min.css">
+    <link rel="stylesheet" href="{{ asset('css/swiper.min.css') }}">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="{{ asset('style.css') }}">
 </head>
 <body class="single-page causes-page">
 @include('menu')
@@ -52,17 +52,17 @@
             </div><!-- .col -->
         </div><!-- .row -->
     </div>
-    
+
 
     <div class="our-causes pt-0">
         <div class="container">
             <div class="row" style="justify-content:center">
                 <div class="col-12 col-md-6 col-lg-3">
                     <div class="cause-wrap">
-                        
+
                         <div class="cause-content-wrap alimentaire">
                             <figure class="m-0">
-                                <img src="images/food.png" style="width: 45%;margin: 0 auto;" alt="">
+                                <img src="{{ asset('images/food.png') }}" style="width: 45%;margin: 0 auto;" alt="">
                             </figure>
                             <header class="entry-header d-flex flex-wrap align-items-center mb-3">
                                 <h3 style="text-align:center" class="entry-title w-100 m-0"><a style="color:#ff5a00" href="#">250 Francs CFA</a></h3>
@@ -76,13 +76,13 @@
 
                     </div><!-- .cause-wrap -->
                 </div><!-- .col -->
-                
+
                 <div class="col-12 col-md-6 col-lg-3">
                     <div class="cause-wrap">
-                        
+
                         <div class="cause-content-wrap alimentaire">
                             <figure class="m-0">
-                                <img src="images/food.png" style="width: 45%;margin: 0 auto;" alt="">
+                                <img src="{{ asset('images/food.png') }}" style="width: 45%;margin: 0 auto;" alt="">
                             </figure>
                             <header class="entry-header d-flex flex-wrap align-items-center mb-3">
                                 <h3 style="text-align:center" class="entry-title w-100 m-0"><a style="color:#ff5a00" href="#">500 Francs CFA</a></h3>
@@ -96,13 +96,13 @@
 
                     </div><!-- .cause-wrap -->
                 </div><!-- .col -->
-                
+
                 <div class="col-12 col-md-6 col-lg-3">
                     <div class="cause-wrap">
-                        
+
                         <div class="cause-content-wrap alimentaire">
                             <figure class="m-0">
-                                <img src="images/food.png" style="width: 45%;margin: 0 auto;" alt="">
+                                <img src="{{ asset('images/food.png') }}" style="width: 45%;margin: 0 auto;" alt="">
                             </figure>
                             <header class="entry-header d-flex flex-wrap align-items-center mb-3">
                                 <h3 style="text-align:center" class="entry-title w-100 m-0"><a style="color:#ff5a00" href="#">2 500 Francs CFA</a></h3>
@@ -116,13 +116,13 @@
 
                     </div><!-- .cause-wrap -->
                 </div><!-- .col -->
-                
+
                 <div class="col-12 col-md-6 col-lg-3">
                     <div class="cause-wrap">
-                        
+
                         <div class="cause-content-wrap alimentaire">
                             <figure class="m-0">
-                                <img src="images/food.png" style="width: 45%;margin: 0 auto;" alt="">
+                                <img src="{{ asset('images/food.png') }}" style="width: 45%;margin: 0 auto;" alt="">
                             </figure>
                             <header class="entry-header d-flex flex-wrap align-items-center mb-3">
                                 <h3 style="text-align:center" class="entry-title w-100 m-0"><a style="color:#ff5a00" href="#">6 000 Francs CFA</a></h3>
@@ -137,7 +137,7 @@
                     </div><!-- .cause-wrap -->
                 </div><!-- .col -->
 
-                
+
 
             </div>
         </div><!-- .container -->
@@ -152,15 +152,15 @@
             </div><!-- .col -->
         </div><!-- .row -->
     </div>
-    
+
     <div class="our-causes pt-0">
         <div class="container">
             <div class="row" style="justify-content:center">
                 <div class="col-12 col-md-6 col-lg-3">
-                    <div class="cause-wrap">    
+                    <div class="cause-wrap">
                         <div class="cause-content-wrap sante">
                             <figure class="m-0">
-                                <img src="images/health.png" style="width: 45%;margin: 0 auto;" alt="">
+                                <img src="{{ asset('images/health.png') }}" style="width: 45%;margin: 0 auto;" alt="">
                             </figure>
                             <header class="entry-header d-flex flex-wrap align-items-center mb-3">
                                 <h3 style="text-align:center" class="entry-title w-100 m-0"><a style="color:#00AF80" href="#">250 Francs CFA</a></h3>
@@ -174,12 +174,12 @@
 
                     </div><!-- .cause-wrap -->
                 </div>
-                
+
                 <div class="col-12 col-md-6 col-lg-3">
-                    <div class="cause-wrap">    
+                    <div class="cause-wrap">
                         <div class="cause-content-wrap sante">
                             <figure class="m-0">
-                                <img src="images/health.png" style="width: 45%;margin: 0 auto;" alt="">
+                                <img src="{{ asset('images/health.png') }}" style="width: 45%;margin: 0 auto;" alt="">
                             </figure>
                             <header class="entry-header d-flex flex-wrap align-items-center mb-3">
                                 <h3 style="text-align:center" class="entry-title w-100 m-0"><a style="color:#00AF80" href="#">500 Francs CFA</a></h3>
@@ -195,10 +195,10 @@
                 </div>
 
                 <div class="col-12 col-md-6 col-lg-3">
-                    <div class="cause-wrap">    
+                    <div class="cause-wrap">
                         <div class="cause-content-wrap sante">
                             <figure class="m-0">
-                                <img src="images/health.png" style="width: 45%;margin: 0 auto;" alt="">
+                                <img src="{{ asset('images/health.png') }}" style="width: 45%;margin: 0 auto;" alt="">
                             </figure>
                             <header class="entry-header d-flex flex-wrap align-items-center mb-3">
                                 <h3 style="text-align:center" class="entry-title w-100 m-0"><a style="color:#00AF80" href="#">2 500 Francs CFA</a></h3>
@@ -212,12 +212,12 @@
 
                     </div><!-- .cause-wrap -->
                 </div>
-                
+
                 <div class="col-12 col-md-6 col-lg-3">
-                    <div class="cause-wrap">    
+                    <div class="cause-wrap">
                         <div class="cause-content-wrap sante">
                             <figure class="m-0">
-                                <img src="images/health.png" style="width: 45%;margin: 0 auto;" alt="">
+                                <img src="{{ asset('images/health.png') }}" style="width: 45%;margin: 0 auto;" alt="">
                             </figure>
                             <header class="entry-header d-flex flex-wrap align-items-center mb-3">
                                 <h3 style="text-align:center" class="entry-title w-100 m-0"><a style="color:#00AF80" href="#">6 000 Francs CFA</a></h3>
@@ -237,7 +237,7 @@
     </div>
 
     </form>
-    
+
     <div class="container">
         <div class="row">
             <div class="col-12">
@@ -247,8 +247,8 @@
             </div><!-- .col -->
         </div><!-- .row -->
     </div>
-    
-    
+
+
     <div class="our-causes pt-0">
         <div class="container">
             <div class="row" style="justify-content:center">
@@ -260,12 +260,12 @@
                         <button id="dons_libres" type="button" style="border:none;cursor:pointer" class="btn btn-warning">Je souhaite faire un don libre</button>
                     </p>
                 </div>
-                
+
             </div>
         </div><!-- .container -->
     </div>
 
-  
+
     <footer class="site-footer"><!-- .footer-widgets -->
 
         <div class="footer-bar">
@@ -281,14 +281,14 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> Tous 
         </div><!-- .footer-bar -->
     </footer><!-- .site-footer -->
 
-    <script type='text/javascript' src='js/jquery.js'></script>
-    <script type='text/javascript' src='js/jquery.collapsible.min.js'></script>
-    <script type='text/javascript' src='js/swiper.min.js'></script>
-    <script type='text/javascript' src='js/jquery.countdown.min.js'></script>
-    <script type='text/javascript' src='js/circle-progress.min.js'></script>
-    <script type='text/javascript' src='js/jquery.countTo.min.js'></script>
-    <script type='text/javascript' src='js/jquery.barfiller.js'></script>
-    <script type='text/javascript' src='js/custom.js'></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.collapsible.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/swiper.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.countdown.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/circle-progress.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.countTo.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.barfiller.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/custom.js') }}"></script>
 
     <script>
         var $=jQuery.noConflict();

@@ -8,25 +8,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
     <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="{{ asset('css/bootstrap.min.css') }}">
 
     <!-- FontAwesome CSS -->
-    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="{{ asset('css/font-awesome.min.css') }}">
 
     <!-- ElegantFonts CSS -->
-    <link rel="stylesheet" href="css/elegant-fonts.css">
+    <link rel="stylesheet" href="{{ asset('css/elegant-fonts.css') }}">
 
     <!-- themify-icons CSS -->
-    <link rel="stylesheet" href="css/themify-icons.css">
+    <link rel="stylesheet" href="{{ asset('css/themify-icons.css') }}">
 
     <!-- Swiper CSS -->
-    <link rel="stylesheet" href="css/swiper.min.css">
+    <link rel="stylesheet" href="{{ asset('css/swiper.min.css') }}">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="{{ asset('style.css') }}">
 </head>
 <body class="single-page causes-page">
-  
+
 @include('menu')
 
 
@@ -68,22 +68,22 @@
 
                             <form id="commandform">
                                 <meta name="csrf-token" content="{{ csrf_token() }}">
-                            
+
                             @isset($ba_250)
                                 <tr>
                                     <td> Bon alimentaire 250 FCFA</td>
                                     <td> {{ $ba_250 }} </td>
                                     <td> 250 </td>
-                                    <td> {{ number_format(250 * $ba_250,0,'.',' ') }} 
-                                        <input type="hidden" value='{{$ba_250}}' name='ba_250'> 
+                                    <td> {{ number_format(250 * $ba_250,0,'.',' ') }}
+                                        <input type="hidden" value='{{$ba_250}}' name='ba_250'>
                                     </td>
-    
+
                                     @php
                                         $total += 250 * $ba_250
                                     @endphp
                                 </tr>
                             @endisset
-                            
+
                             @isset($ba_500)
                                 <tr>
                                     <td> Bon alimentaire 500 FCFA</td>
@@ -92,90 +92,90 @@
                                     <td> {{ number_format(500 * $ba_500,0,'.',' ') }}
                                         <input type="hidden" value='{{$ba_500}}' name='ba_500'>
                                     </td>
-                                    
+
                                     @php
                                         $total += 500 * $ba_500
                                     @endphp
                                 </tr>
                             @endisset
-                            
+
                             @isset($ba_2500)
                                 <tr>
                                     <td> Bon alimentaire 2 500 FCFA</td>
                                     <td> {{ $ba_2500 }} </td>
                                     <td> 2 500 </td>
                                     <td> {{ number_format(2500 * $ba_2500,0,'.',' ') }}
-                                        <input type="hidden" value='{{$ba_2500}}' name='ba_2500'> 
+                                        <input type="hidden" value='{{$ba_2500}}' name='ba_2500'>
                                     </td>
                                     @php
                                         $total += 2500 * $ba_2500
                                     @endphp
                                 </tr>
                             @endisset
-                            
+
                             @isset($ba_6000)
                                 <tr>
                                     <td> Bon alimentaire 6 000 FCFA</td>
                                     <td> {{ $ba_6000 }} </td>
                                     <td> 6 000 </td>
                                     <td> {{ number_format(6000 * $ba_6000,0,'.',' ') }}
-                                        <input type="hidden" value='{{$ba_6000}}' name='ba_6000'> 
+                                        <input type="hidden" value='{{$ba_6000}}' name='ba_6000'>
                                     </td>
                                     @php
                                         $total += 6000 * $ba_6000
                                     @endphp
                                 </tr>
                             @endisset
-                            
+
                             @isset($bs_250)
                                 <tr>
                                     <td> Bon santé 250 FCFA</td>
                                     <td> {{ $bs_250 }} </td>
                                     <td> 250 </td>
-                                    <td> {{ number_format(250 * $bs_250,0,'.',' ') }} 
-                                        <input type="hidden" value='{{$bs_250}}' name='bs_250'> 
+                                    <td> {{ number_format(250 * $bs_250,0,'.',' ') }}
+                                        <input type="hidden" value='{{$bs_250}}' name='bs_250'>
                                     </td>
                                     @php
                                         $total += 250 * $bs_250
                                     @endphp
                                 </tr>
                             @endisset
-                            
+
                             @isset($bs_500)
                                 <tr>
                                     <td> Bon santé 500 FCFA</td>
                                     <td> {{ $bs_500 }} </td>
                                     <td> 500 </td>
-                                    <td> {{ number_format(500 * $bs_500,0,'.',' ') }} 
-                                        <input type="hidden" value='{{$bs_500}}' name='bs_500'> 
+                                    <td> {{ number_format(500 * $bs_500,0,'.',' ') }}
+                                        <input type="hidden" value='{{$bs_500}}' name='bs_500'>
                                     </td>
                                     @php
                                         $total += 500 * $bs_500
                                     @endphp
                                 </tr>
                             @endisset
-                            
+
                             @isset($bs_2500)
                                 <tr>
                                     <td> Bon santé 2 500 FCFA</td>
                                     <td> {{ $bs_2500 }} </td>
                                     <td> 2 500 </td>
-                                    <td> {{ number_format(2500 * $bs_2500,0,'.',' ') }} 
-                                        <input type="hidden" value='{{$bs_2500}}' name='bs_2500'> 
+                                    <td> {{ number_format(2500 * $bs_2500,0,'.',' ') }}
+                                        <input type="hidden" value='{{$bs_2500}}' name='bs_2500'>
                                     </td>
                                     @php
                                         $total += 2500 * $bs_2500
                                     @endphp
                                 </tr>
                             @endisset
-                            
+
                             @isset($bs_6000)
                                 <tr>
                                     <td> Bon santé 6 000 FCFA</td>
                                     <td> {{ $bs_6000 }} </td>
                                     <td> 6 000 </td>
-                                    <td> {{ number_format(6000 * $bs_6000,0,'.',' ') }} 
-                                        <input type="hidden" value='{{$bs_6000}}' name='bs_6000'> 
+                                    <td> {{ number_format(6000 * $bs_6000,0,'.',' ') }}
+                                        <input type="hidden" value='{{$bs_6000}}' name='bs_6000'>
                                     </td>
                                     @php
                                         $total += 6000 * $bs_6000
@@ -183,14 +183,14 @@
                                 </tr>
                             @endisset
                             </form>
-                            
+
                             <tr>
                                 <td colspan="3"> <b> Total</b> </td>
                                 <td> <b> {{ number_format($total,0,'.',' ') }} </b> </td>
                             </tr>
                         </tbody>
                     </table>
-                    
+
                     <div>
                         <p style="color:#ff5a00">
                             <b><u>NB:</u> Après validation de votre commande, Merci d'effectuer le règlement par Moov Money au +225 41 06 16 34.</b>
@@ -201,14 +201,14 @@
                         <button id="command" class="mr-4" style="width:auto;background-color: #004085;">Télécharger</button>
                         <button id="command" class="send" style="width:auto">Valider la commande</button>
                     </div>
-                    
+
                 </div>
             </div><!-- .col -->
         </div><!-- .row -->
     </div>
-    
 
-  
+
+
     <footer class="site-footer"><!-- .footer-widgets -->
 
         <div class="footer-bar">
@@ -224,14 +224,14 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> 2020 
         </div><!-- .footer-bar -->
     </footer><!-- .site-footer -->
 
-    <script type='text/javascript' src='js/jquery.js'></script>
-    <script type='text/javascript' src='js/jquery.collapsible.min.js'></script>
-    <script type='text/javascript' src='js/swiper.min.js'></script>
-    <script type='text/javascript' src='js/jquery.countdown.min.js'></script>
-    <script type='text/javascript' src='js/circle-progress.min.js'></script>
-    <script type='text/javascript' src='js/jquery.countTo.min.js'></script>
-    <script type='text/javascript' src='js/jquery.barfiller.js'></script>
-    <script type='text/javascript' src='js/custom.js'></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.collapsible.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/swiper.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.countdown.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/circle-progress.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.countTo.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.barfiller.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/custom.js') }}"></script>
 
     <script>
         var $=jQuery.noConflict();
@@ -240,7 +240,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> 2020 
             $(".send").click(function(e){
                 e.preventDefault();
                 let form = $("#commandform").serialize();
-                
+
                 $.post("/confirm_command", form,
                     function(data, status){
                         if (data == 'success') {

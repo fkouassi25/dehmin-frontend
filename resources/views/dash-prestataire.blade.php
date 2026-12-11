@@ -12,15 +12,15 @@
     <!-- <link rel="canonical" href="https://getbootstrap.com/docs/4.4/examples/dashboard/"> -->
 
     <!-- Bootstrap core CSS -->
-<link rel="stylesheet" href="css/bootstrap.min.css">
-<link rel="stylesheet" href="css/font-awesome.min.css">
+<link rel="stylesheet" href="{{ asset('css/bootstrap.min.css') }}">
+<link rel="stylesheet" href="{{ asset('css/font-awesome.min.css') }}">
 
 <link rel="stylesheet" href="https://cdn.datatables.net/1.10.20/css/dataTables.bootstrap4.min.css">
-   
+
     <!-- Favicons -->
-<link rel="apple-touch-icon" href="/docs/4.4/assets/img/favicons/apple-touch-icon.png" sizes="180x180">
-<link rel="icon" href="/docs/4.4/assets/img/favicons/favicon-32x32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="/docs/4.4/assets/img/favicons/favicon-16x16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="/docs/4.4/assets/img/favicons/apple-touch-icon.png') }}" sizes="180x180">
+<link rel="icon" href="/docs/4.4/assets/img/favicons/favicon-32x32.png') }}" sizes="32x32" type="image/png">
+<link rel="icon" href="/docs/4.4/assets/img/favicons/favicon-16x16.png') }}" sizes="16x16" type="image/png">
 <link rel="mask-icon" href="/docs/4.4/assets/img/favicons/safari-pinned-tab.svg" color="#563d7c">
 <link rel="icon" href="/docs/4.4/assets/img/favicons/favicon.ico">
 <meta name="msapplication-config" content="/docs/4.4/assets/img/favicons/browserconfig.xml">
@@ -53,11 +53,11 @@
         color:white;
         font-weight: bold;
       }
-      
+
       .bg-logout {
         color:white;
       }
-      
+
       .bg-logout:hover {
         color:white;
         text-decoration:none;
@@ -86,7 +86,7 @@
       <a class="navbar-brand bg-nom col-sm-3 col-md-2 mr-0" style="width: fit-content;" href="#"> {{ Auth::guard('prestataire')->user()->nom_magasin }} </a>
       <ul class="navbar-nav px-3">
         <li class="nav-item text-nowrap">
-          <span href="#sidebar" data-toggle="collapse" data-target="#sidebar" aria-expanded="true" class="dropdown-toggle" style="cursor:pointer; color:white;"><i class="fa fa-bars"></i></span> 
+          <span href="#sidebar" data-toggle="collapse" data-target="#sidebar" aria-expanded="true" class="dropdown-toggle" style="cursor:pointer; color:white;"><i class="fa fa-bars"></i></span>
           <!-- <a class="bg-logout" href="{{route('logout')}}"> Déconnexion </a> -->
         </li>
       </ul>
@@ -97,14 +97,14 @@
     <nav id="sidebar" class="collapse show col-md-2 bg-light sidebar">
       <div class="sidebar-sticky">
         <ul class="nav flex-column">
-        
+
           <li class="nav-item">
             <a class="nav-link" href="{{route('presta-valid-bon')}}">
               <i class="fa fa-shopping-cart" title="Edit"></i>
               Valider un Bon
             </a>
           </li>
-          
+
           <li class="nav-item">
             <a class="nav-link" href="{{route('presta-list-bon')}}">
             <svg class="bi bi-file-earmark" width="1em" height="1em" viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
@@ -130,18 +130,18 @@
               Déconnexion
             </a>
           </li>
-         
+
         </ul>
 
       </div>
     </nav>
 
     <main role="main" class="col-md-9 ml-sm-auto col-lg-10 px-4">
-      
+
 
       <h6 class="mt-4">Solde du compte: <span class="badge badge-pill badge-warning"> {{ number_format($solde,0,'.',' ') }} </span></h6>
       <div class="table-responsive">
-        
+
         @if(sizeof($data) != 0)
         <table id="operation" class="table table-striped table-sm">
           <thead>
@@ -153,7 +153,7 @@
             </tr>
           </thead>
           <tbody>
-          
+
           @foreach($data as $dt)
             <tr>
               <td> {{ $dt['designation'] }} </td>
@@ -164,7 +164,7 @@
           @endforeach
           </tbody>
         </table>
-       
+
         @else
         <div class="alert alert-info" role="alert">
           Aucune opération trouvée.

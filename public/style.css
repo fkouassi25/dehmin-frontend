@@ -755,7 +755,7 @@ ul.tabs-nav .tab-nav.active {
 .home-page-welcome {
     position: relative;
     padding: 96px 0;
-    background: url("images/welcome-bg.jpg") no-repeat center;
+    background: url("images/welcome-bg.jpg') }}") no-repeat center;
     background-size: cover;
     z-index: 99;
 }
@@ -988,7 +988,7 @@ ul.tabs-nav .tab-nav.active {
 .our-causes {
     position: relative;
     padding: 96px 0;
-    background: url("images/cause-bg.jpg") no-repeat center;
+    background: url("images/cause-bg.jpg') }}") no-repeat center;
     background-size: cover;
     z-index: 99;
 }
@@ -2010,7 +2010,7 @@ ul.tabs-nav .tab-nav.active {
     padding: 96px 0 90px;
     font-weight: 500;
     color: #929191;
-    background: url("images/foot-bg.jpg") no-repeat center;
+    background: url("images/foot-bg.jpg') }}") no-repeat center;
     background-size: cover;
     z-index: 99;
 }

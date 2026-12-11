@@ -8,22 +8,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
     <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="{{ asset('css/bootstrap.min.css') }}">
 
     <!-- FontAwesome CSS -->
-    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="{{ asset('css/font-awesome.min.css') }}">
 
     <!-- ElegantFonts CSS -->
-    <link rel="stylesheet" href="css/elegant-fonts.css">
+    <link rel="stylesheet" href="{{ asset('css/elegant-fonts.css') }}">
 
     <!-- themify-icons CSS -->
-    <link rel="stylesheet" href="css/themify-icons.css">
+    <link rel="stylesheet" href="{{ asset('css/themify-icons.css') }}">
 
     <!-- Swiper CSS -->
-    <link rel="stylesheet" href="css/swiper.min.css">
+    <link rel="stylesheet" href="{{ asset('css/swiper.min.css') }}">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="{{ asset('style.css') }}">
 
     <style>
         ul {
@@ -63,7 +63,7 @@
             <!-- <div class="row mb-5">
                 <div class="col-md-12">
                     <div>
-                        <img style="width: 100%;height: 300px;" src="images/about.jpg" alt="">
+                        <img style="width: 100%;height: 300px;" src="{{ asset('images/about.jpg') }}" alt="">
                     </div>
                 </div>
             </div> -->
@@ -73,9 +73,9 @@
                     <h6 class="sp-h">Types de Bons :</h6>
                     <p><b>BONS ALIMENTAIRES – </b></p>
                     <p>
-                        <b><i>225 FCFA /UNITE</i></b> ou <b><i>500 FCFA /UNITE</i></b> : bons pour un repas modeste mais précieux. S’utilise uniquement dans un commerce alimentaire, 
+                        <b><i>225 FCFA /UNITE</i></b> ou <b><i>500 FCFA /UNITE</i></b> : bons pour un repas modeste mais précieux. S’utilise uniquement dans un commerce alimentaire,
                     </p>
-                    
+
                     <p><b>BONS DE SANTE – </b></p>
                     <p>
                         <b><i>225 FCFA /UNITE</i></b> ou <b><i>500 FCFA /UNITE</i></b> : bons pour un médicament vendu au détail à la pharmacie
@@ -110,9 +110,9 @@
                     <p style="text-align:center">
                         <b>www.dehmin.org</b>
                     </p>
-                    
+
                     <p style="text-align:center">
-                        <b>ou l'application</b> <img style="width: 100px;margin-left: 10px;" src="images/logo.png" width="50px" alt="">
+                        <b>ou l'application</b> <img style="width: 100px;margin-left: 10px;" src="{{ asset('images/logo.png') }}" width="50px" alt="">
                     </p>
 
                     <p class="mt-5">
@@ -139,14 +139,14 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> 2020 
     </footer><!-- .site-footer -->
 
 
-    <script type='text/javascript' src='js/jquery.js'></script>
-    <script type='text/javascript' src='js/jquery.collapsible.min.js'></script>
-    <script type='text/javascript' src='js/swiper.min.js'></script>
-    <script type='text/javascript' src='js/jquery.countdown.min.js'></script>
-    <script type='text/javascript' src='js/circle-progress.min.js'></script>
-    <script type='text/javascript' src='js/jquery.countTo.min.js'></script>
-    <script type='text/javascript' src='js/jquery.barfiller.js'></script>
-    <script type='text/javascript' src='js/custom.js'></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.collapsible.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/swiper.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.countdown.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/circle-progress.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.countTo.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.barfiller.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/custom.js') }}"></script>
 
     <script type='text/javascript'>
     var $=jQuery.noConflict();
@@ -178,7 +178,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> 2020 
         // function checkValid(data) {
         //     let isValid = true;
         //     const mandatory = [
-        //         {name:'nom_magasin', pattern: /^\s*$/, errMsg:'Le nom du magasin ne peut pas être vide.'}, 
+        //         {name:'nom_magasin', pattern: /^\s*$/, errMsg:'Le nom du magasin ne peut pas être vide.'},
         //         {name:'localisation_magasin', pattern: /^\s*$/, errMsg:'La localisation ne peut pas être vide.'},
         //         {name:'nom_prenom_representant', pattern: /^\s*$/, errMsg:'Le champs nom & prénom du représentant ne peut pas être vide.'},
         //         {name:'pwd', pattern: /^\s*$/, errMsg:'Le mot de passe ne peut pas être vide.'},
@@ -221,7 +221,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> 2020 
         //     $('.pp_field').show()
         //     $('.pm_field').hide()
         // }
-        
+
         // function hideFieldP(opts) {
         //     $('#choixp').val('pp')
         //     $('.pp_field').hide()

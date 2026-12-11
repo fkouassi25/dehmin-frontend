@@ -12,12 +12,12 @@
     <!-- <link rel="canonical" href="https://getbootstrap.com/docs/4.4/examples/dashboard/"> -->
 
     <!-- Bootstrap core CSS -->
-<link rel="stylesheet" href="css/bootstrap.min.css">
-<link rel="stylesheet" href="css/font-awesome.min.css">
+<link rel="stylesheet" href="{{ asset('css/bootstrap.min.css') }}">
+<link rel="stylesheet" href="{{ asset('css/font-awesome.min.css') }}">
     <!-- Favicons -->
-<link rel="apple-touch-icon" href="/docs/4.4/assets/img/favicons/apple-touch-icon.png" sizes="180x180">
-<link rel="icon" href="/docs/4.4/assets/img/favicons/favicon-32x32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="/docs/4.4/assets/img/favicons/favicon-16x16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="/docs/4.4/assets/img/favicons/apple-touch-icon.png') }}" sizes="180x180">
+<link rel="icon" href="/docs/4.4/assets/img/favicons/favicon-32x32.png') }}" sizes="32x32" type="image/png">
+<link rel="icon" href="/docs/4.4/assets/img/favicons/favicon-16x16.png') }}" sizes="16x16" type="image/png">
 <link rel="mask-icon" href="/docs/4.4/assets/img/favicons/safari-pinned-tab.svg" color="#563d7c">
 <link rel="icon" href="/docs/4.4/assets/img/favicons/favicon.ico">
 <meta name="msapplication-config" content="/docs/4.4/assets/img/favicons/browserconfig.xml">
@@ -50,11 +50,11 @@
         color:white;
         font-weight: bold;
       }
-      
+
       .bg-logout {
         color:white;
       }
-      
+
       .bg-logout:hover {
         color:white;
         text-decoration:none;
@@ -82,7 +82,7 @@
     <nav class="col-md-2 d-none d-md-block bg-light sidebar">
       <div class="sidebar-sticky">
         <ul class="nav flex-column">
-        
+
           <li class="nav-item">
             <a class="nav-link active" href="{{route('presta-valid-bon')}}">
               <i class="fa fa-shopping-cart" title="Edit"></i>
@@ -107,14 +107,14 @@
               Compte prestataire <span class="sr-only">(current)</span>
             </a>
           </li>
-         
+
         </ul>
 
       </div>
     </nav>
 
     <main role="main" class="col-md-9 ml-sm-auto col-lg-10 px-4">
-      
+
 
       <meta name="csrf-token" content="{{ csrf_token() }}">
       <h5 class="mt-5 mb-4" style="text-align:center">Veuillez saisir le numéro du Bon de commande</h5>
@@ -128,18 +128,18 @@
           <div class="card-body">
             <h5 class="card-title">Bon valide!</h5>
             <p>Numéro: <b id="numbon">112 258 369</b></p>
-            <p class="card-text">Il s'agit d'un bon <b id="typebon">alimentaire</b> d'une valeur de <b id="prixbon">500</b> Francs CFA 
+            <p class="card-text">Il s'agit d'un bon <b id="typebon">alimentaire</b> d'une valeur de <b id="prixbon">500</b> Francs CFA
             disponible pour le bénéficaire <b id="nombenef">Nom prenom</b> / <b id="celbenef">cel</b>. </p>
             <a id="consommer" style="background-color: #ff5a00;border: #ff5a00;" href="#" class="btn btn-primary">Consommer le bon</a>
           </div>
         </div>
       </div>
-      
+
     </main>
   </div>
 </div>
 
-<script type='text/javascript' src='js/jquery.js'></script>
+<script type='text/javascript' src="{{ asset('js/jquery.js') }}"></script>
 <script>
   var $=jQuery.noConflict();
   $.ajaxSetup({headers: {'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')}});
@@ -161,7 +161,7 @@
           $('#celbenef').html(data.cel);
       });
     });
-    
+
     $("#consommer").click(function(e){
       e.preventDefault();
       let c = confirm(`Voulez-vous vraiment consommer ce bon ?`);
@@ -171,7 +171,7 @@
           function(data, status){
           if (data == 'error') {alert(`Une erreur s'est produite.`); return}
           if (data == 'not found') {alert(`Ce numéro de bon n'est pas valable.`); return}
-          
+
           alert(`Bon consommé avec succès! Merci!`);
           $('#info').hide();
         });

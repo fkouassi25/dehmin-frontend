@@ -8,22 +8,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
     <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="{{ asset('css/bootstrap.min.css') }}">
 
     <!-- FontAwesome CSS -->
-    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="{{ asset('css/font-awesome.min.css') }}">
 
     <!-- ElegantFonts CSS -->
-    <link rel="stylesheet" href="css/elegant-fonts.css">
+    <link rel="stylesheet" href="{{ asset('css/elegant-fonts.css') }}">
 
     <!-- themify-icons CSS -->
-    <link rel="stylesheet" href="css/themify-icons.css">
+    <link rel="stylesheet" href="{{ asset('css/themify-icons.css') }}">
 
     <!-- Swiper CSS -->
-    <link rel="stylesheet" href="css/swiper.min.css">
+    <link rel="stylesheet" href="{{ asset('css/swiper.min.css') }}">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="{{ asset('style.css') }}">
 </head>
 <body class="single-page contact-page">
 @include('menu')
@@ -54,25 +54,25 @@
                 </div><!-- .col -->
 
                 <div class="col-12 col-lg-7">
-                
-                    <form id="signupform" class="contact-form"> 
+
+                    <form id="signupform" class="contact-form">
                         <meta name="csrf-token" content="{{ csrf_token() }}">
                         <select id="choixp" name="typepersonne" class="field-required custom-select">
                             <option selected value="pp">Personne physique</option>
                             <option value="pm">Personne morale</option>
-                        </select>        
+                        </select>
                         <input class="field-required pp_field" name="nom" type="text" placeholder="Nom">
                         <input class="field-required pp_field" name="prenom" type="text" placeholder="Prénoms">
                         <input class="field-required pm_field" name="designation" type="text" placeholder="Désignation">
-                        
+
                         <input name="telephone" type="text" placeholder="N° Tel">
                         <input class="field-required" name="mobile" type="text" placeholder="N° Cel">
-                        
+
                         <input name="bp" type="text" placeholder="BP">
                         <select id="commune" name="commune" class="field-required custom-select" required>
                             <option value="">Veuillez sélectionner votre commune</option>
                         </select>
-                        
+
                         <select id="country" name="country" class="field-required custom-select" required>
                             <option value="">Veuillez sélectionner votre pays</option>
                         </select>
@@ -110,14 +110,14 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> 2020 
     </footer><!-- .site-footer -->
 
 
-    <script type='text/javascript' src='js/jquery.js'></script>
-    <script type='text/javascript' src='js/jquery.collapsible.min.js'></script>
-    <script type='text/javascript' src='js/swiper.min.js'></script>
-    <script type='text/javascript' src='js/jquery.countdown.min.js'></script>
-    <script type='text/javascript' src='js/circle-progress.min.js'></script>
-    <script type='text/javascript' src='js/jquery.countTo.min.js'></script>
-    <script type='text/javascript' src='js/jquery.barfiller.js'></script>
-    <script type='text/javascript' src='js/custom.js'></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.collapsible.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/swiper.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.countdown.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/circle-progress.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.countTo.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.barfiller.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/custom.js') }}"></script>
 
     <script type='text/javascript'>
     var $=jQuery.noConflict();
@@ -130,7 +130,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> 2020 
                 $('#commune').append(`<option value="${data[i][0].toUpperCase()}${data[i].slice(1)}">${data[i]}</option>`)
             }
         });
-        
+
         $.get("/list_country",
         function(data, status){
             for (const key in data) {
@@ -139,10 +139,10 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> 2020 
             }
         });
 
-        
+
         $('#choixp').change(function(){
             var selectedP = $(this).children("option:selected").val();
-            
+
             if (selectedP == 'pm') {
                 $('.pp_field').hide()
                 $('.pm_field').show()
@@ -177,7 +177,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> 2020 
                 {name:'mobile', pattern: /^\s*$/, errMsg:'Le N° Cel ne peut pas être vide.'},
                 {name:'commune', pattern: /^\s*$/, errMsg:'La commune ne peut pas être vide.'},
             ];
-            
+
             const typePers = $('#choixp').val()
             if (typePers == 'pp') {
                 mandatory.push({name:'nom', pattern: /^\s*$/, errMsg:'Le nom ne peut pas être vide.'})
@@ -185,7 +185,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> 2020 
             } else {
                 mandatory.push({name:'designation', pattern: /^\s*$/, errMsg:'La désignation ne peut pas être vide.'})
             }
-            
+
 
             let dt = data.split("&")
             let sol = []
@@ -223,7 +223,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> 2020 
             $('.pp_field').show()
             $('.pm_field').hide()
         }
-        
+
         function hideFieldP(opts) {
             $('#choixp').val('pp')
             $('.pp_field').hide()

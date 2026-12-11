@@ -8,22 +8,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
     <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="{{ asset('css/bootstrap.min.css') }}">
 
     <!-- FontAwesome CSS -->
-    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="{{ asset('css/font-awesome.min.css') }}">
 
     <!-- ElegantFonts CSS -->
-    <link rel="stylesheet" href="css/elegant-fonts.css">
+    <link rel="stylesheet" href="{{ asset('css/elegant-fonts.css') }}">
 
     <!-- themify-icons CSS -->
-    <link rel="stylesheet" href="css/themify-icons.css">
+    <link rel="stylesheet" href="{{ asset('css/themify-icons.css') }}">
 
     <!-- Swiper CSS -->
-    <link rel="stylesheet" href="css/swiper.min.css">
+    <link rel="stylesheet" href="{{ asset('css/swiper.min.css') }}">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="{{ asset('style.css') }}">
 </head>
 <body class="single-page contact-page">
 @include('menu')
@@ -54,8 +54,8 @@
                 </div><!-- .col -->
 
                 <div class="col-12 col-lg-7">
-                
-                    <form id="signupform" method="post" class="contact-form"> 
+
+                    <form id="signupform" method="post" class="contact-form">
                         @csrf
                         <h5>Infos Parrain</h5>
                         <select id="choixp" name="typepersonne" class="field-required custom-select">
@@ -75,7 +75,7 @@
                         <textarea class="field-required" required placeholder="Description de la situation qui justifie l’inscription" name="benef_motivation" cols="30" rows="10"></textarea>
                         <input class="field-required" name="benef_lien_parente" type="text" placeholder="Quel est votre lien de parenté avec ce bénéficaire?">
 
-                        
+
                         <p style="font-size:.7em;width:100%"> <span style="color:red;display:inline">(*)</span> Les champs en rouge sont obligatoires.</p>
                         <span>
                             <button id="send" type="submit" style="cursor:pointer" class="btn gradient-bg">Soumettre la proposition</button>
@@ -104,14 +104,14 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> 2020 
     </footer><!-- .site-footer -->
 
 
-    <script type='text/javascript' src='js/jquery.js'></script>
-    <script type='text/javascript' src='js/jquery.collapsible.min.js'></script>
-    <script type='text/javascript' src='js/swiper.min.js'></script>
-    <script type='text/javascript' src='js/jquery.countdown.min.js'></script>
-    <script type='text/javascript' src='js/circle-progress.min.js'></script>
-    <script type='text/javascript' src='js/jquery.countTo.min.js'></script>
-    <script type='text/javascript' src='js/jquery.barfiller.js'></script>
-    <script type='text/javascript' src='js/custom.js'></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.collapsible.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/swiper.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.countdown.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/circle-progress.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.countTo.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.barfiller.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/custom.js') }}"></script>
 
     <script type='text/javascript'>
     var $=jQuery.noConflict();

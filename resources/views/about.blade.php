@@ -8,22 +8,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
     <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="{{ asset('css/bootstrap.min.css') }}">
 
     <!-- FontAwesome CSS -->
-    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="{{ asset('css/font-awesome.min.css') }}">
 
     <!-- ElegantFonts CSS -->
-    <link rel="stylesheet" href="css/elegant-fonts.css">
+    <link rel="stylesheet" href="{{ asset('css/elegant-fonts.css') }}">
 
     <!-- themify-icons CSS -->
-    <link rel="stylesheet" href="css/themify-icons.css">
+    <link rel="stylesheet" href="{{ asset('css/themify-icons.css') }}">
 
     <!-- Swiper CSS -->
-    <link rel="stylesheet" href="css/swiper.min.css">
+    <link rel="stylesheet" href="{{ asset('css/swiper.min.css') }}">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="{{ asset('style.css') }}">
 
     <style>
         ul {
@@ -36,7 +36,7 @@
         ul li {
             margin-right: 2rem;
         }
-        
+
         .sp-h {
             color: #ff4800;
             font-weight: bold;
@@ -63,7 +63,7 @@
             <div class="row mb-5">
                 <div class="col-md-12">
                     <div>
-                        <!--<img style="width: 100%;height: 300px;" src="images/about.jpg" alt="">-->
+                        <!--<img style="width: 100%;height: 300px;" src="{{ asset('images/about.jpg') }}" alt="">-->
                     </div>
                 </div>
             </div>
@@ -76,12 +76,12 @@
 
                         <div class="mt-5">
                             <p>
-                                Un groupe de donateurs qui a souhaité continuer à faire une aumône utile et ciblée en ces temps de COVID19. 
+                                Un groupe de donateurs qui a souhaité continuer à faire une aumône utile et ciblée en ces temps de COVID19.
                                 Nous avons mis en place une solution technologique moderne, qui respecte la distanciation sociale, et nous la mettons à votre service.
                             </p>
 
                             <p>
-                                Désormais vous pourrez faire un don, qui se transformera en bon électronique et vous vous assurerez que le bénéficiaire l’utilisera à bon escient. 
+                                Désormais vous pourrez faire un don, qui se transformera en bon électronique et vous vous assurerez que le bénéficiaire l’utilisera à bon escient.
                             </p>
                         </div><!-- .entry-content -->
 
@@ -92,9 +92,9 @@
                 </div><!-- .col -->
 
                 <!--<div class="col-12 col-lg-6 order-1 order-lg-2">-->
-                <!--    <img src="images/about-r.jpg" alt="about" style="width: inherit;">-->
+                <!--    <img src="{{ asset('images/about-r.jpg') }}" alt="about" style="width: inherit;">-->
                 <!--</div>-->
-                
+
             </div><!-- .row -->
 
             <div class="row">
@@ -119,29 +119,29 @@
                         M. <b>JAAFAR TOURE</b> : Multi Entrepreneur, Expertise des réseaux mobiles, Fondateur et DG J.Bat-Group.
                     </p>
                     <p>
-                        Mme <b>FANTA BERNATH DE FONT REAULX</b> : Multi-Entrepreneur, Négoce Matières Premières Agricoles, 
+                        Mme <b>FANTA BERNATH DE FONT REAULX</b> : Multi-Entrepreneur, Négoce Matières Premières Agricoles,
                         <br> CEO Terrya Merchant Group – Initiatrice du mouvement DEHMIN
                     </p>
                     <h6 class="sp-h">Nos Remerciements à nos mécènes</h6>
                     <ul>
                         <li>Dr S. DOUGROU,</li>
                         <li>M. BONAVENTURE KALOU,</li>
-                        
+
                     </ul>
-                    
+
                     <ul>
                         <li>M. DOSSANHOUA KONE,</li>
                         <li>M. BLAISE KRAFA,</li>
                     </ul>
-                    
-                    
+
+
                     <ul>
                         <li>Dr A. OBROU, </li>
                         <li>M. DAVID PIL,</li>
                         <li>Dr E. ZUNON</li>
                     </ul>
                     <p class="mt-4">
-                        <span class="sp-h">Notre reconnaissance à La mairie de Cocody en la personne de</span> <b>M. Jean Marc YACE</b> <span class="sp-h">et au doyenné</span> <b>Père Jacques NOMEL</b> 
+                        <span class="sp-h">Notre reconnaissance à La mairie de Cocody en la personne de</span> <b>M. Jean Marc YACE</b> <span class="sp-h">et au doyenné</span> <b>Père Jacques NOMEL</b>
                         <span class="sp-h">qui ont permis le lancement de l’action DEHMIN covid19.</span>
                     </p>
                 </div>
@@ -165,14 +165,14 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> 2020 
     </footer><!-- .site-footer -->
 
 
-    <script type='text/javascript' src='js/jquery.js'></script>
-    <script type='text/javascript' src='js/jquery.collapsible.min.js'></script>
-    <script type='text/javascript' src='js/swiper.min.js'></script>
-    <script type='text/javascript' src='js/jquery.countdown.min.js'></script>
-    <script type='text/javascript' src='js/circle-progress.min.js'></script>
-    <script type='text/javascript' src='js/jquery.countTo.min.js'></script>
-    <script type='text/javascript' src='js/jquery.barfiller.js'></script>
-    <script type='text/javascript' src='js/custom.js'></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.collapsible.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/swiper.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.countdown.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/circle-progress.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.countTo.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.barfiller.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/custom.js') }}"></script>
 
 
 </body>

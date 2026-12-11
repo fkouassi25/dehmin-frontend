@@ -8,22 +8,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
     <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="{{ asset('css/bootstrap.min.css') }}">
 
     <!-- FontAwesome CSS -->
-    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="{{ asset('css/font-awesome.min.css') }}">
 
     <!-- ElegantFonts CSS -->
-    <link rel="stylesheet" href="css/elegant-fonts.css">
+    <link rel="stylesheet" href="{{ asset('css/elegant-fonts.css') }}">
 
     <!-- themify-icons CSS -->
-    <link rel="stylesheet" href="css/themify-icons.css">
+    <link rel="stylesheet" href="{{ asset('css/themify-icons.css') }}">
 
     <!-- Swiper CSS -->
-    <link rel="stylesheet" href="css/swiper.min.css">
+    <link rel="stylesheet" href="{{ asset('css/swiper.min.css') }}">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="{{ asset('style.css') }}">
 </head>
 <body class="single-page contact-page">
 <header class="site-header">
@@ -54,7 +54,7 @@
             <div class="row">
                 <div class="col-12 d-flex flex-wrap justify-content-between align-items-center">
                     <div class="site-branding d-flex align-items-center">
-                        <a class="d-block" href="index.html" rel="home"><img class="d-block" src="images/logo.png" alt="logo"></a>
+                        <a class="d-block" href="index.html" rel="home"><img class="d-block" src="{{ asset('images/logo.png') }}" alt="logo"></a>
                     </div><!-- .site-branding -->
 
                     <nav class="site-navigation d-flex justify-content-end align-items-center">
@@ -100,7 +100,7 @@
                         <p>Bienvenue, chez theCharity. Merci de nous aider à faire de ce monde un monde meilleur.
                             Nous sommes tous affectés par le covid-19, votre aide est la bienvenue.
                         </p>
-                        
+
                         <ul class="contact-social d-flex flex-wrap align-items-center">
                             <li><a href="#"><i class="fa fa-pinterest-p"></i></a></li>
                             <li><a href="#"><i class="fa fa-facebook"></i></a></li>
@@ -119,23 +119,23 @@
                 </div><!-- .col -->
 
                 <div class="col-12 col-lg-7">
-                
-                    <form id="signupform" class="contact-form"> 
+
+                    <form id="signupform" class="contact-form">
                         <meta name="csrf-token" content="{{ csrf_token() }}">
                         <select id="choix_acteur" name="acteur" class="custom-select">
                             <option selected value="donateur">Je souhaite être un donateur</option>
                             <option value="beneficiaire">Je souhaite être un bénéficiaire</option>
                             <option value="prestataire">Je souhaite être un prestataire</option>
-                        </select>        
+                        </select>
                         <select id="choixp" name="typepersonne" class="custom-select">
                             <option selected value="pp">Personne physique</option>
                             <option value="pm">Personne morale</option>
-                        </select>        
+                        </select>
                         <input class="pp_field" name="nom" type="text" placeholder="Nom">
                         <input class="pp_field" name="prenom" type="text" placeholder="Prénoms">
                         <input class="beneficiaire_field" name="cni" type="text" placeholder="N° CNI">
                         <input class="pm_field" name="designation" type="text" placeholder="Désignation">
-                        
+
                         <input class="prestataire_field" name="nom_magasin" type="text" placeholder="Nom du magasin">
                         <input class="prestataire_field" name="localisation_magasin" type="text" placeholder="Localisation">
                         <input class="prestataire_field" name="nom_prenom_representant" type="text" placeholder="Nom & Prénoms du Représentant">
@@ -143,7 +143,7 @@
 
                         <input class="pp_field" name="mobile" type="text" placeholder="Mobile">
                         <input class="pm_field" name="telephone" type="text" placeholder="Téléphone">
-                        
+
                         <input name="bp" class="donateur_field" type="text" placeholder="BP">
                         <input name="commune" type="text" placeholder="Commune">
 
@@ -166,7 +166,7 @@
                 <div class="row">
                     <div class="col-12 col-md-6 col-lg-3">
                         <div class="foot-about">
-                            <h2><a class="foot-logo" href="#"><img src="images/foot-logo.png" alt=""></a></h2>
+                            <h2><a class="foot-logo" href="#"><img src="{{ asset('images/foot-logo.png') }}" alt=""></a></h2>
 
                             <p>Lorem ipsum dolor sit amet, con sectetur adipiscing elit. Mauris temp us vestib ulum mauris.Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris tempus vestib ulum mauris.Lorem ipsum dolo.</p>
 
@@ -253,14 +253,14 @@
     </footer><!-- .site-footer -->
 
 
-    <script type='text/javascript' src='js/jquery.js'></script>
-    <script type='text/javascript' src='js/jquery.collapsible.min.js'></script>
-    <script type='text/javascript' src='js/swiper.min.js'></script>
-    <script type='text/javascript' src='js/jquery.countdown.min.js'></script>
-    <script type='text/javascript' src='js/circle-progress.min.js'></script>
-    <script type='text/javascript' src='js/jquery.countTo.min.js'></script>
-    <script type='text/javascript' src='js/jquery.barfiller.js'></script>
-    <script type='text/javascript' src='js/custom.js'></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.collapsible.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/swiper.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.countdown.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/circle-progress.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.countTo.min.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.barfiller.js') }}"></script>
+    <script type='text/javascript' src="{{ asset('js/custom.js') }}"></script>
 
     <script type='text/javascript'>
     var $=jQuery.noConflict();
@@ -271,7 +271,7 @@
         $('.prestataire_field').hide(); //on cache tous les champs de personne morale
 
         // listen event: au cas ou il change de type de personne
-        
+
         $('#choix_acteur').change(function(){
             var selectedA = $(this).children("option:selected").val();
 
@@ -282,7 +282,7 @@
                 $('.donateur_field').hide()
                 $('.prestataire_field').hide()
             }
-            
+
             if (selectedA == 'donateur') {
                 $('#choixp').show()
                 showFieldPP('changeSelectedValue')
@@ -290,7 +290,7 @@
                 $('.beneficiaire_field').hide()
                 $('.prestataire_field').hide()
             }
-            
+
             if (selectedA == 'prestataire') {
                 $('#choixp').hide()
                 hideFieldP()
@@ -298,12 +298,12 @@
                 $('.donateur_field').hide()
                 $('.beneficiaire_field').hide()
             }
-            
+
         });
-        
+
         $('#choixp').change(function(){
             var selectedP = $(this).children("option:selected").val();
-            
+
             if (selectedP == 'pm') {
                 $('.pp_field').hide()
                 $('.pm_field').show()
@@ -328,7 +328,7 @@
             $('.pp_field').show()
             $('.pm_field').hide()
         }
-        
+
         function hideFieldP(opts) {
             $('#choixp').val('pp')
             $('.pp_field').hide()

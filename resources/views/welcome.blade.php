@@ -8,31 +8,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
     <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="{{ asset('css/bootstrap.min.css') }}">
 
     <!-- FontAwesome CSS -->
-    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="{{ asset('css/font-awesome.min.css') }}">
 
     <!-- ElegantFonts CSS -->
-    <link rel="stylesheet" href="css/elegant-fonts.css">
+    <link rel="stylesheet" href="{{ asset('css/elegant-fonts.css') }}">
 
     <!-- themify-icons CSS -->
-    <link rel="stylesheet" href="css/themify-icons.css">
+    <link rel="stylesheet" href="{{ asset('css/themify-icons.css') }}">
 
     <!-- Swiper CSS -->
-    <link rel="stylesheet" href="css/swiper.min.css">
+    <link rel="stylesheet" href="{{ asset('css/swiper.min.css') }}">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="{{ asset('style.css') }}">
 </head>
 <body>
-    
+
     @include('menu')
 
     <div class="swiper-container hero-slider">
         <div class="swiper-wrapper">
             <div class="swiper-slide hero-content-wrap">
-                <img src="images/hero.jpg" alt="">
+                <img src="{{ asset('images/hero.jpg') }}" alt="">
 
                 <div class="hero-content-overlay position-absolute w-100 h-100">
                     <div class="container h-100">
@@ -61,26 +61,26 @@
             </div><!-- .container -->
         </div><!-- .pagination-wrap -->
 
-      
+
     </div><!-- .hero-slider -->
 
     <div class="home-page-icon-boxes">
         <div class="container">
             <div class="row">
-                
+
 
                 <div class="col-12 col-md-6 col-lg-4 mt-4 mt-lg-0">
                     <a href="{{route('signup_donateur')}}" class="ablock">
                         <div class="icon-box active">
                             <figure class="d-flex justify-content-center">
-                                <img src="images/donation-gray.png" alt="">
-                                <img src="images/donation-white.png" alt="">
+                                <img src="{{ asset('images/donation-gray.png') }}" alt="">
+                                <img src="{{ asset('images/donation-white.png') }}" alt="">
                             </figure>
 
                             <header class="entry-header">
                                 <h3 class="entry-title">S'inscrire en tant que Donateur</h3>
                             </header>
-                            
+
                             <div class="entry-content">
                                 <p>Bienfaiteur effectuant des dons qui profiteront à dautres ... </p>
                             </div>
@@ -92,8 +92,8 @@
                     <a href="{{route('signup_prestataire')}}" class="ablock">
                         <div class="icon-box">
                             <figure class="d-flex justify-content-center">
-                                <img src="images/hands-gray.png" alt="">
-                                <img src="images/hands-white.png" alt="">
+                                <img src="{{ asset('images/hands-gray.png') }}" alt="">
+                                <img src="{{ asset('images/hands-white.png') }}" alt="">
                             </figure>
 
                             <header class="entry-header">
@@ -110,9 +110,9 @@
                     <a href="{{route('signup_benef')}}" class="ablock">
                         <div class="icon-box ">
                             <figure class="d-flex justify-content-center">
-                            <img src="images/charity-gray.png" alt="">
-                                <img src="images/charity-white.png" alt="">
-                            
+                            <img src="{{ asset('images/charity-gray.png') }}" alt="">
+                                <img src="{{ asset('images/charity-white.png') }}" alt="">
+
                         </figure>
 
                             <header class="entry-header">
@@ -124,8 +124,8 @@
                             </div>
                         </div>
                     </a>
-                </div> 
-                
+                </div>
+
             </div><!-- .row -->
         </div><!-- .container -->
     </div><!-- .home-page-icon-boxes -->
@@ -146,14 +146,14 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> 2020 
         </div><!-- .footer-bar -->
     </footer><!-- .site-footer -->
 
-    <script type='text/javascript' src='js/jquery.js'></script>
-    <script type='text/javascript' src='js/jquery.collapsible.min.js'></script>
-    <script type='text/javascript' src='js/swiper.min.js'></script>
-    <script type='text/javascript' src='js/jquery.countdown.min.js'></script>
-    <script type='text/javascript' src='js/circle-progress.min.js'></script>
-    <script type='text/javascript' src='js/jquery.countTo.min.js'></script>
-    <script type='text/javascript' src='js/jquery.barfiller.js'></script>
-    <script type='text/javascript' src='js/custom.js'></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.js') }}""></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.collapsible.min.js') }}""></script>
+    <script type='text/javascript' src="{{ asset('js/swiper.min.js') }}""></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.countdown.min.js') }}""></script>
+    <script type='text/javascript' src="{{ asset('js/circle-progress.min.js') }}""></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.countTo.min.js') }}""></script>
+    <script type='text/javascript' src="{{ asset('js/jquery.barfiller.js') }}""></script>
+    <script type='text/javascript' src="{{ asset('js/custom.js') }}""></script>
 
 </body>
 </html>

@@ -12,13 +12,13 @@
     <!-- <link rel="canonical" href="https://getbootstrap.com/docs/4.4/examples/dashboard/"> -->
 
     <!-- Bootstrap core CSS -->
-<link rel="stylesheet" href="css/bootstrap.min.css">
-<link rel="stylesheet" href="css/font-awesome.min.css">
+<link rel="stylesheet" href="{{ asset('css/bootstrap.min.css') }}">
+<link rel="stylesheet" href="{{ asset('css/font-awesome.min.css') }}">
 <link rel="stylesheet" href="https://cdn.datatables.net/1.10.20/css/dataTables.bootstrap4.min.css">
     <!-- Favicons -->
-<link rel="apple-touch-icon" href="/docs/4.4/assets/img/favicons/apple-touch-icon.png" sizes="180x180">
-<link rel="icon" href="/docs/4.4/assets/img/favicons/favicon-32x32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="/docs/4.4/assets/img/favicons/favicon-16x16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="/docs/4.4/assets/img/favicons/apple-touch-icon.png') }}" sizes="180x180">
+<link rel="icon" href="/docs/4.4/assets/img/favicons/favicon-32x32.png') }}" sizes="32x32" type="image/png">
+<link rel="icon" href="/docs/4.4/assets/img/favicons/favicon-16x16.png') }}" sizes="16x16" type="image/png">
 <link rel="mask-icon" href="/docs/4.4/assets/img/favicons/safari-pinned-tab.svg" color="#563d7c">
 <link rel="icon" href="/docs/4.4/assets/img/favicons/favicon.ico">
 <meta name="msapplication-config" content="/docs/4.4/assets/img/favicons/browserconfig.xml">
@@ -51,7 +51,7 @@
         color:white;
         font-weight: bold;
       }
-      
+
       .bg-logout {
         color:white;
       }
@@ -83,7 +83,7 @@
     <nav class="col-md-2 d-none d-md-block bg-light sidebar">
       <div class="sidebar-sticky">
         <ul class="nav flex-column">
-        
+
           <li class="nav-item">
             <a class="nav-link" href="{{route('presta-valid-bon')}}">
               <i class="fa fa-shopping-cart" title="Edit"></i>
@@ -108,14 +108,14 @@
               Compte prestataire <span class="sr-only">(current)</span>
             </a>
           </li>
-         
+
         </ul>
 
       </div>
     </nav>
 
     <main role="main" class="col-md-9 ml-sm-auto col-lg-10 px-4">
-      
+
 
       <h2>Liste des bons validés</h2>
       <div class="table-responsive">
@@ -142,7 +142,7 @@
               <td> {{ $dt['cel'] }} </td>
             </tr>
             @endforeach
-           
+
           </tbody>
         </table>
         @else
